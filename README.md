@@ -87,8 +87,8 @@ Verifica si la API está funcionando correctamente.
 
 ```json
 {
-  "nombre": "Sebastian Morales",
-  "email": "sebastian@gmail.com",
+  "nombre": "Ronaldo Rincon ",
+  "email": "ronaldo@gmail.com",
   "plan": "pro"
 }
 ```
@@ -98,8 +98,8 @@ Verifica si la API está funcionando correctamente.
 ```json
 {
   "_id": "682b9f1a0f1b1d00123abc01",
-  "nombre": "Sebastian Morales",
-  "email": "sebastian@gmail.com",
+  "nombre": "Ronaldo Rincon",
+  "email": "ronaldo@gmail.com",
   "plan": "pro",
   "activo": true,
   "createdAt": "2026-05-19T10:00:00.000Z",
@@ -119,8 +119,8 @@ Verifica si la API está funcionando correctamente.
 [
   {
     "_id": "682b9f1a0f1b1d00123abc01",
-    "nombre": "Sebastian Morales",
-    "email": "sebastian@gmail.com",
+    "nombre": "Ronaldo Rincon",
+    "email": "ronaldo@gmail.com",
     "plan": "pro",
     "activo": true
   }
@@ -144,8 +144,8 @@ GET /api/members/682b9f1a0f1b1d00123abc01
 ```json
 {
   "_id": "682b9f1a0f1b1d00123abc01",
-  "nombre": "Sebastian Morales",
-  "email": "sebastian@gmail.com",
+  "nombre": "Ronaldo Rincon",
+  "email": "ronaldo@gmail.com",
   "plan": "pro",
   "activo": true
 }
@@ -170,8 +170,8 @@ GET /api/members/682b9f1a0f1b1d00123abc01
 ```json
 {
   "_id": "682b9f1a0f1b1d00123abc01",
-  "nombre": "Sebastian Morales",
-  "email": "sebastian@gmail.com",
+  "nombre": "Ronaldo Rincon",
+  "email": "ronaldo@gmail.com",
   "plan": "enterprise",
   "activo": true
 }
